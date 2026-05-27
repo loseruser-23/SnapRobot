@@ -1,0 +1,18 @@
+# Environment variables (Secrets)
+.env
+*.env
+
+# Google Credentials
+credentials.json
+**/credentials.json
+oauth_credentials.json
+token.pickle
+**/token.pickle
+
+# Audio files (optional, biar repo ringan)
+*.wav
+*.mp3
+
+# Python cache
+__pycache__/
+*.pyc
